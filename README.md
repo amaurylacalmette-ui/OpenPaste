@@ -1,5 +1,7 @@
 # OpenPaste
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A lightweight clipboard history manager for your desktop.
 
 OpenPaste quietly remembers everything you copy. Your normal workflow never
